@@ -5,3 +5,7 @@ def calculate_total(price, quantity):
 
 def greet_user(name):
     return f"Hello, {name}!"
+
+
+def divide_numbers(a, b):
+    return a / b
